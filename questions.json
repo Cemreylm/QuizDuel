@@ -1,0 +1,2402 @@
+[
+  {
+    "question": "Divina Commedia kimin eseridir?",
+    "options": [
+      "Boccaccio",
+      "Petrarca",
+      "Cervantes",
+      "Dante"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Guernica tablosunu kim yaptı?",
+    "options": [
+      "Goya",
+      "Miró",
+      "Picasso",
+      "Dalí"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Don Kişot'un yazarı kimdir?",
+    "options": [
+      "Dante",
+      "Molière",
+      "Goethe",
+      "Cervantes"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Suç ve Ceza'nın yazarı kimdir?",
+    "options": [
+      "Tolstoy",
+      "Çehov",
+      "Dostoyevski",
+      "Gogol"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Küçük Prens'in yazarı kimdir?",
+    "options": [
+      "Jules Verne",
+      "Victor Hugo",
+      "Albert Camus",
+      "Saint-Exupéry"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Çığlık tablosunun ressamı kimdir?",
+    "options": [
+      "Claude Monet",
+      "Gustav Klimt",
+      "Paul Cézanne",
+      "Edvard Munch"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Dört Mevsim konçertoları kime aittir?",
+    "options": [
+      "Mozart",
+      "Bach",
+      "Vivaldi",
+      "Handel"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Sefiller romanının yazarı kimdir?",
+    "options": [
+      "Balzac",
+      "Flaubert",
+      "Victor Hugo",
+      "Zola"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Satrançta başlangıçta kaç taş bulunur?",
+    "options": [
+      "32",
+      "28",
+      "30",
+      "36"
+    ],
+    "correct": 0,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Nobel Edebiyat Ödülü alan ilk Türk kimdir?",
+    "options": [
+      "Aziz Nesin",
+      "Nazım Hikmet",
+      "Orhan Pamuk",
+      "Yaşar Kemal"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Hamlet hangi ülkede geçer?",
+    "options": [
+      "İskoçya",
+      "İngiltere",
+      "Norveç",
+      "Danimarka"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Mona Lisa hangi müzededir?",
+    "options": [
+      "Orsay",
+      "Uffizi",
+      "Prado",
+      "Louvre"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İnci Küpeli Kız tablosu kime aittir?",
+    "options": [
+      "Van Gogh",
+      "Rembrandt",
+      "Vermeer",
+      "Rubens"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Metamorfoz romanının yazarı kimdir?",
+    "options": [
+      "Proust",
+      "Joyce",
+      "Camus",
+      "Kafka"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Fındıkkıran balesinin bestecisi kimdir?",
+    "options": [
+      "Çaykovski",
+      "Stravinski",
+      "Rimski-Korsakov",
+      "Prokofyev"
+    ],
+    "correct": 0,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İlyada destanı geleneksel olarak kime atfedilir?",
+    "options": [
+      "Platon",
+      "Homeros",
+      "Sofokles",
+      "Hesiodos"
+    ],
+    "correct": 1,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Sistine Şapeli tavanını kim resmetti?",
+    "options": [
+      "Raphael",
+      "Botticelli",
+      "Leonardo",
+      "Michelangelo"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Yüzüklerin Efendisi'nin yazarı kimdir?",
+    "options": [
+      "C. S. Lewis",
+      "H. G. Wells",
+      "Tolkien",
+      "George Orwell"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Gurur ve Önyargı'nın yazarı kimdir?",
+    "options": [
+      "Mary Shelley",
+      "Virginia Woolf",
+      "Emily Brontë",
+      "Jane Austen"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Frankenstein romanının yazarı kimdir?",
+    "options": [
+      "Mary Shelley",
+      "Bram Stoker",
+      "Jane Austen",
+      "Agatha Christie"
+    ],
+    "correct": 0,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Satrançta rok sırasında şah kaç kare ilerler?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correct": 0,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Briç oyununda standart destede kaç kart vardır?",
+    "options": [
+      "52",
+      "56",
+      "54",
+      "48"
+    ],
+    "correct": 0,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Olimpiyat simgesinde kaç halka vardır?",
+    "options": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Maratonun resmi uzunluğu kaç kilometredir?",
+    "options": [
+      "41,195",
+      "43,195",
+      "42,195",
+      "40,195"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Beyaz Diş romanının yazarı kimdir?",
+    "options": [
+      "Ernest Hemingway",
+      "Jack London",
+      "Mark Twain",
+      "John Steinbeck"
+    ],
+    "correct": 1,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Yüzyıllık Yalnızlık'ın yazarı kimdir?",
+    "options": [
+      "Jorge Luis Borges",
+      "Mario Vargas Llosa",
+      "Gabriel García Márquez",
+      "Pablo Neruda"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Kürk Mantolu Madonna'nın yazarı kimdir?",
+    "options": [
+      "Sait Faik",
+      "Ahmet Hamdi Tanpınar",
+      "Peyami Safa",
+      "Sabahattin Ali"
+    ],
+    "correct": 3,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Saatleri Ayarlama Enstitüsü kimin eseridir?",
+    "options": [
+      "Oğuz Atay",
+      "Kemal Tahir",
+      "Ahmet Hamdi Tanpınar",
+      "Orhan Kemal"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Tutunamayanlar kimin eseridir?",
+    "options": [
+      "Yaşar Kemal",
+      "Yusuf Atılgan",
+      "Oğuz Atay",
+      "Orhan Pamuk"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İnce Memed kimin eseridir?",
+    "options": [
+      "Yaşar Kemal",
+      "Orhan Kemal",
+      "Kemal Tahir",
+      "Fakir Baykurt"
+    ],
+    "correct": 0,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Bolero adlı orkestra eserinin bestecisi kimdir?",
+    "options": [
+      "Bizet",
+      "Ravel",
+      "Saint-Saëns",
+      "Debussy"
+    ],
+    "correct": 1,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Aida operasının bestecisi kimdir?",
+    "options": [
+      "Verdi",
+      "Wagner",
+      "Rossini",
+      "Puccini"
+    ],
+    "correct": 0,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Felsefede mağara alegorisi kime aittir?",
+    "options": [
+      "Platon",
+      "Aristoteles",
+      "Sokrates",
+      "Epikuros"
+    ],
+    "correct": 0,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Düşünüyorum öyleyse varım sözü kime aittir?",
+    "options": [
+      "Kant",
+      "Hume",
+      "Descartes",
+      "Spinoza"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Gülün Adı romanının yazarı kimdir?",
+    "options": [
+      "Italo Calvino",
+      "Alberto Moravia",
+      "Umberto Eco",
+      "Primo Levi"
+    ],
+    "correct": 2,
+    "category": "Genel kültür",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Magna Carta hangi yılda imzalandı?",
+    "options": [
+      "1066",
+      "1315",
+      "1415",
+      "1215"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Westphalia Barışı hangi yıldadır?",
+    "options": [
+      "1618",
+      "1648",
+      "1688",
+      "1713"
+    ],
+    "correct": 1,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Fransız Devrimi hangi yılda başladı?",
+    "options": [
+      "1789",
+      "1799",
+      "1776",
+      "1815"
+    ],
+    "correct": 0,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Waterloo Savaşı hangi yıldadır?",
+    "options": [
+      "1805",
+      "1815",
+      "1821",
+      "1812"
+    ],
+    "correct": 1,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Tanzimat Fermanı hangi yılda ilan edildi?",
+    "options": [
+      "1808",
+      "1856",
+      "1876",
+      "1839"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Islahat Fermanı hangi yılda ilan edildi?",
+    "options": [
+      "1908",
+      "1839",
+      "1856",
+      "1876"
+    ],
+    "correct": 2,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Kanun-i Esasi hangi yılda ilan edildi?",
+    "options": [
+      "1908",
+      "1856",
+      "1876",
+      "1921"
+    ],
+    "correct": 2,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Lozan Antlaşması hangi yılda imzalandı?",
+    "options": [
+      "1924",
+      "1920",
+      "1921",
+      "1923"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "TBMM hangi yılda açıldı?",
+    "options": [
+      "1923",
+      "1920",
+      "1921",
+      "1919"
+    ],
+    "correct": 1,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Saltanat hangi yılda kaldırıldı?",
+    "options": [
+      "1920",
+      "1922",
+      "1924",
+      "1923"
+    ],
+    "correct": 1,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Halifelik hangi yılda kaldırıldı?",
+    "options": [
+      "1923",
+      "1924",
+      "1925",
+      "1922"
+    ],
+    "correct": 1,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Malazgirt Savaşı hangi yıldadır?",
+    "options": [
+      "1243",
+      "1040",
+      "1176",
+      "1071"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Miryokefalon Savaşı hangi yıldadır?",
+    "options": [
+      "1071",
+      "1243",
+      "1176",
+      "1302"
+    ],
+    "correct": 2,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Kösedağ Savaşı hangi yıldadır?",
+    "options": [
+      "1402",
+      "1243",
+      "1176",
+      "1299"
+    ],
+    "correct": 1,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Ankara Savaşı hangi yıldadır?",
+    "options": [
+      "1396",
+      "1453",
+      "1444",
+      "1402"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İstanbul'un fethinde Bizans imparatoru kimdi?",
+    "options": [
+      "VIII. Mihail",
+      "I. Justinianus",
+      "II. Basileios",
+      "XI. Konstantinos"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Osmanlı'da ilk matbaayı kuran isimlerden biri kimdir?",
+    "options": [
+      "Evliya Çelebi",
+      "Piri Reis",
+      "Katip Çelebi",
+      "İbrahim Müteferrika"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Süveyş Kanalı hangi yılda açıldı?",
+    "options": [
+      "1869",
+      "1909",
+      "1889",
+      "1859"
+    ],
+    "correct": 0,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Panama Kanalı hangi yılda açıldı?",
+    "options": [
+      "1914",
+      "1924",
+      "1934",
+      "1904"
+    ],
+    "correct": 0,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Berlin Duvarı hangi yılda açıldı ve yıkılma süreci başladı?",
+    "options": [
+      "1991",
+      "1989",
+      "1990",
+      "1987"
+    ],
+    "correct": 1,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Roma İmparatorluğu'nun ilk imparatoru kimdir?",
+    "options": [
+      "Augustus",
+      "Tiberius",
+      "Nero",
+      "Traianus"
+    ],
+    "correct": 0,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Hammurabi hangi uygarlığın hükümdarıydı?",
+    "options": [
+      "Babil",
+      "Asur",
+      "Hitit",
+      "Urartu"
+    ],
+    "correct": 0,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Rosetta Taşı hangi ülkede bulundu?",
+    "options": [
+      "Yunanistan",
+      "İtalya",
+      "Irak",
+      "Mısır"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Rönesans ilk olarak hangi bölgede gelişti?",
+    "options": [
+      "İberya",
+      "Balkanlar",
+      "İskandinavya",
+      "İtalya"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İlk modern Olimpiyatlar hangi şehirde düzenlendi?",
+    "options": [
+      "Roma",
+      "Atina",
+      "Londra",
+      "Paris"
+    ],
+    "correct": 1,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Sputnik 1 hangi yılda fırlatıldı?",
+    "options": [
+      "1961",
+      "1969",
+      "1951",
+      "1957"
+    ],
+    "correct": 3,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "İlk insanlı Ay inişi hangi yıldadır?",
+    "options": [
+      "1973",
+      "1971",
+      "1969",
+      "1967"
+    ],
+    "correct": 2,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Amerikan Bağımsızlık Bildirgesi hangi yıldadır?",
+    "options": [
+      "1783",
+      "1766",
+      "1776",
+      "1789"
+    ],
+    "correct": 2,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Viyana Kongresi hangi yılda sona erdi?",
+    "options": [
+      "1815",
+      "1804",
+      "1848",
+      "1821"
+    ],
+    "correct": 0,
+    "category": "Tarih",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Birleşmiş Milletler hangi yılda kuruldu?",
+    "options": [
+      "1950",
+      "1945",
+      "1948",
+      "1919"
+    ],
+    "correct": 1,
+    "category": "Tarih",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Kanada'nın başkenti neresidir?",
+    "options": [
+      "Montreal",
+      "Toronto",
+      "Ottawa",
+      "Vancouver"
+    ],
+    "correct": 2,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Avustralya'nın başkenti neresidir?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "correct": 2,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Brezilya'nın başkenti neresidir?",
+    "options": [
+      "Salvador",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília"
+    ],
+    "correct": 3,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Yeni Zelanda'nın başkenti neresidir?",
+    "options": [
+      "Wellington",
+      "Dunedin",
+      "Auckland",
+      "Christchurch"
+    ],
+    "correct": 0,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Kazakistan'ın başkenti neresidir?",
+    "options": [
+      "Almatı",
+      "Astana",
+      "Aktau",
+      "Şımkent"
+    ],
+    "correct": 1,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Fas'ın başkenti neresidir?",
+    "options": [
+      "Marakeş",
+      "Kazablanka",
+      "Fes",
+      "Rabat"
+    ],
+    "correct": 3,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İsviçre'nin federal yönetim merkezi neresidir?",
+    "options": [
+      "Zürih",
+      "Lozan",
+      "Bern",
+      "Cenevre"
+    ],
+    "correct": 2,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Moğolistan'ın başkenti neresidir?",
+    "options": [
+      "Bişkek",
+      "Duşanbe",
+      "Ulan Batur",
+      "Astana"
+    ],
+    "correct": 2,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Slovenya'nın başkenti neresidir?",
+    "options": [
+      "Bratislava",
+      "Ljubljana",
+      "Saraybosna",
+      "Zagreb"
+    ],
+    "correct": 1,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Slovakya'nın başkenti neresidir?",
+    "options": [
+      "Budapeşte",
+      "Bratislava",
+      "Prag",
+      "Ljubljana"
+    ],
+    "correct": 1,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Dünyanın en büyük çölü hangisidir?",
+    "options": [
+      "Gobi",
+      "Arabistan",
+      "Sahra",
+      "Antarktika"
+    ],
+    "correct": 3,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Dünyanın en derin gölü hangisidir?",
+    "options": [
+      "Tanganika",
+      "Superior",
+      "Hazar",
+      "Baykal"
+    ],
+    "correct": 3,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Kilimanjaro hangi ülkededir?",
+    "options": [
+      "Kenya",
+      "Uganda",
+      "Etiyopya",
+      "Tanzanya"
+    ],
+    "correct": 3,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Aconcagua hangi ülkededir?",
+    "options": [
+      "Arjantin",
+      "Peru",
+      "Şili",
+      "Bolivya"
+    ],
+    "correct": 0,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Titicaca Gölü hangi iki ülke arasındadır?",
+    "options": [
+      "Peru ve Ekvador",
+      "Peru ve Bolivya",
+      "Brezilya ve Bolivya",
+      "Şili ve Arjantin"
+    ],
+    "correct": 1,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Bering Boğazı hangi iki kıtayı ayırır?",
+    "options": [
+      "Asya ve Afrika",
+      "Asya ve Kuzey Amerika",
+      "Avrupa ve Asya",
+      "Avrupa ve Afrika"
+    ],
+    "correct": 1,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Cebelitarık Boğazı hangi denizi Atlas Okyanusu'na bağlar?",
+    "options": [
+      "Akdeniz",
+      "Baltık Denizi",
+      "Karadeniz",
+      "Kızıldeniz"
+    ],
+    "correct": 0,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Tuna Nehri hangi denize dökülür?",
+    "options": [
+      "Karadeniz",
+      "Ege",
+      "Adriyatik",
+      "Baltık"
+    ],
+    "correct": 0,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Ren Nehri hangi denize dökülür?",
+    "options": [
+      "Akdeniz",
+      "Karadeniz",
+      "Kuzey Denizi",
+      "Baltık"
+    ],
+    "correct": 2,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Mekong Nehri hangi denize dökülür?",
+    "options": [
+      "Arap Denizi",
+      "Kızıldeniz",
+      "Güney Çin Denizi",
+      "Japon Denizi"
+    ],
+    "correct": 2,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Madagaskar hangi okyanustadır?",
+    "options": [
+      "Atlas",
+      "Arktik",
+      "Hint",
+      "Pasifik"
+    ],
+    "correct": 2,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Dünyanın en büyük adası hangisidir?",
+    "options": [
+      "Borneo",
+      "Grönland",
+      "Madagaskar",
+      "Yeni Gine"
+    ],
+    "correct": 1,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Sicilya hangi ülkeye bağlıdır?",
+    "options": [
+      "Yunanistan",
+      "Fransa",
+      "İspanya",
+      "İtalya"
+    ],
+    "correct": 3,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Korsika hangi ülkeye bağlıdır?",
+    "options": [
+      "Portekiz",
+      "İspanya",
+      "Fransa",
+      "İtalya"
+    ],
+    "correct": 2,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Azor Adaları hangi ülkeye bağlıdır?",
+    "options": [
+      "Fransa",
+      "Portekiz",
+      "İtalya",
+      "İspanya"
+    ],
+    "correct": 1,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Atacama Çölü ağırlıklı olarak hangi ülkededir?",
+    "options": [
+      "Arjantin",
+      "Şili",
+      "Meksika",
+      "Peru"
+    ],
+    "correct": 1,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Türkiye'nin en büyük gölü hangisidir?",
+    "options": [
+      "Eğirdir",
+      "Beyşehir",
+      "Tuz",
+      "Van"
+    ],
+    "correct": 3,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Tamamı Türkiye sınırlarında bulunan en uzun nehir hangisidir?",
+    "options": [
+      "Yeşilırmak",
+      "Sakarya",
+      "Kızılırmak",
+      "Gediz"
+    ],
+    "correct": 2,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Nepal'in başkenti neresidir?",
+    "options": [
+      "Katmandu",
+      "Dakka",
+      "Colombo",
+      "Thimphu"
+    ],
+    "correct": 0,
+    "category": "Coğrafya",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Dünyanın yüzölçümü en küçük bağımsız devleti hangisidir?",
+    "options": [
+      "Vatikan",
+      "San Marino",
+      "Nauru",
+      "Monako"
+    ],
+    "correct": 0,
+    "category": "Coğrafya",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Atom numarası 74 olan element hangisidir?",
+    "options": [
+      "Altın",
+      "Volfram",
+      "Platin",
+      "Titanyum"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Hangi gezegenin eksen dönüş süresi yörünge süresinden uzundur?",
+    "options": [
+      "Mars",
+      "Jüpiter",
+      "Merkür",
+      "Venüs"
+    ],
+    "correct": 3,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Işığın boşluktaki hızı yaklaşık kaç km/s'dir?",
+    "options": [
+      "150000",
+      "600000",
+      "450000",
+      "300000"
+    ],
+    "correct": 3,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Elektrik direncinin SI birimi nedir?",
+    "options": [
+      "Watt",
+      "Volt",
+      "Ohm",
+      "Amper"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Manyetik akı yoğunluğunun SI birimi nedir?",
+    "options": [
+      "Henry",
+      "Weber",
+      "Farad",
+      "Tesla"
+    ],
+    "correct": 3,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Basıncın SI birimi nedir?",
+    "options": [
+      "Watt",
+      "Joule",
+      "Pascal",
+      "Newton"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Katalizör tepkimede hangi enerjiyi düşürür?",
+    "options": [
+      "Kinetik enerji",
+      "Aktivasyon enerjisi",
+      "Bağ enerjisinin tamamı",
+      "Potansiyel enerji"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "DNA'da adenin hangi bazla eşleşir?",
+    "options": [
+      "Guanin",
+      "Timin",
+      "Urasil",
+      "Sitozin"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "RNA'da timin yerine hangi baz bulunur?",
+    "options": [
+      "Guanin",
+      "Urasil",
+      "Sitozin",
+      "Adenin"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İnsan hücresinde ATP üretiminin büyük kısmı hangi organelde gerçekleşir?",
+    "options": [
+      "Ribozom",
+      "Lizozom",
+      "Golgi",
+      "Mitokondri"
+    ],
+    "correct": 3,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İnsan vücudunun en küçük kemiği hangisidir?",
+    "options": [
+      "Köprücük",
+      "Üzengi",
+      "Çekiç",
+      "Örs"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "İnsanda insülin hangi organda üretilir?",
+    "options": [
+      "Dalak",
+      "Karaciğer",
+      "Pankreas",
+      "Böbrek"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Kanın pıhtılaşmasında hangi vitamin önemli rol oynar?",
+    "options": [
+      "D",
+      "K",
+      "C",
+      "B12"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Güneş'in ana enerji kaynağı nedir?",
+    "options": [
+      "Radyoaktif bozunma",
+      "Nükleer fisyon",
+      "Yanma",
+      "Nükleer füzyon"
+    ],
+    "correct": 3,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Satürn'ün en büyük uydusu hangisidir?",
+    "options": [
+      "Enceladus",
+      "Mimas",
+      "Titan",
+      "Rhea"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Jüpiter'in en büyük uydusu hangisidir?",
+    "options": [
+      "Callisto",
+      "Europa",
+      "Ganymede",
+      "Io"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Neptün'ün en büyük uydusu hangisidir?",
+    "options": [
+      "Triton",
+      "Charon",
+      "Phobos",
+      "Titan"
+    ],
+    "correct": 0,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Mars'ın iki uydusu hangileridir?",
+    "options": [
+      "Io ve Europa",
+      "Phobos ve Deimos",
+      "Titan ve Rhea",
+      "Triton ve Nereid"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Ozon molekülünde kaç oksijen atomu vardır?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correct": 3,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Sofra tuzunun kimyasal formülü nedir?",
+    "options": [
+      "CaCl2",
+      "NaOH",
+      "KCl",
+      "NaCl"
+    ],
+    "correct": 3,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Avogadro sabiti yaklaşık kaçtır?",
+    "options": [
+      "3,14 × 10²³",
+      "9,81 × 10²³",
+      "6,02 × 10²³",
+      "1,60 × 10²³"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Ses hangi ortamda yayılamaz?",
+    "options": [
+      "Hava",
+      "Boşluk",
+      "Su",
+      "Çelik"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Bir ışık yılı neyin birimidir?",
+    "options": [
+      "Zaman",
+      "Enerji",
+      "Uzaklık",
+      "Hız"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Periyodik tabloda Fe hangi elementtir?",
+    "options": [
+      "Fransiyum",
+      "Fosfor",
+      "Flor",
+      "Demir"
+    ],
+    "correct": 3,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Kuantum belirsizlik ilkesi kimin adıyla anılır?",
+    "options": [
+      "Fermi",
+      "Planck",
+      "Heisenberg",
+      "Bohr"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Genel görelilik kuramını kim geliştirdi?",
+    "options": [
+      "Maxwell",
+      "Einstein",
+      "Faraday",
+      "Newton"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Penisilini keşfeden bilim insanı kimdir?",
+    "options": [
+      "Alexander Fleming",
+      "Joseph Lister",
+      "Robert Koch",
+      "Louis Pasteur"
+    ],
+    "correct": 0,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İlk Nobel ödüllü kadın kimdir?",
+    "options": [
+      "Dorothy Hodgkin",
+      "Marie Curie",
+      "Irène Joliot-Curie",
+      "Lise Meitner"
+    ],
+    "correct": 1,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Bir ahtapotun kaç kalbi vardır?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Dünya atmosferinde en bol bulunan gaz hangisidir?",
+    "options": [
+      "Argon",
+      "Oksijen",
+      "Azot",
+      "Karbondioksit"
+    ],
+    "correct": 2,
+    "category": "Bilim",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Interstellar filminin yönetmeni kimdir?",
+    "options": [
+      "James Cameron",
+      "Ridley Scott",
+      "Christopher Nolan",
+      "Denis Villeneuve"
+    ],
+    "correct": 2,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "The Godfather filminin yönetmeni kimdir?",
+    "options": [
+      "Sergio Leone",
+      "Francis Ford Coppola",
+      "Martin Scorsese",
+      "Brian De Palma"
+    ],
+    "correct": 1,
+    "category": "Film ve dizi",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Pulp Fiction filminin yönetmeni kimdir?",
+    "options": [
+      "Robert Rodriguez",
+      "Guy Ritchie",
+      "Quentin Tarantino",
+      "David Fincher"
+    ],
+    "correct": 2,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Spirited Away filminin yönetmeni kimdir?",
+    "options": [
+      "Hayao Miyazaki",
+      "Satoshi Kon",
+      "Makoto Shinkai",
+      "Isao Takahata"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Parasite filminin yönetmeni kimdir?",
+    "options": [
+      "Kim Ki-duk",
+      "Lee Chang-dong",
+      "Park Chan-wook",
+      "Bong Joon-ho"
+    ],
+    "correct": 3,
+    "category": "Film ve dizi",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Gladiator (2000) filminin yönetmeni kimdir?",
+    "options": [
+      "Ridley Scott",
+      "James Cameron",
+      "Peter Jackson",
+      "Oliver Stone"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "The Grand Budapest Hotel filminin yönetmeni kimdir?",
+    "options": [
+      "Tim Burton",
+      "Paul Thomas Anderson",
+      "David Lynch",
+      "Wes Anderson"
+    ],
+    "correct": 3,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Inception hangi yılda gösterime girdi?",
+    "options": [
+      "2010",
+      "2014",
+      "2012",
+      "2008"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "The Matrix ilk kez hangi yılda gösterime girdi?",
+    "options": [
+      "2001",
+      "1997",
+      "2003",
+      "1999"
+    ],
+    "correct": 3,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Titanic (1997) filminin yönetmeni kimdir?",
+    "options": [
+      "James Cameron",
+      "Steven Spielberg",
+      "Robert Zemeckis",
+      "Ridley Scott"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Forrest Gump filminin yönetmeni kimdir?",
+    "options": [
+      "Ron Howard",
+      "Robert Zemeckis",
+      "Frank Darabont",
+      "Steven Spielberg"
+    ],
+    "correct": 1,
+    "category": "Film ve dizi",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "The Shawshank Redemption hangi yazarın eserinden uyarlanmıştır?",
+    "options": [
+      "John Grisham",
+      "Stephen King",
+      "Michael Crichton",
+      "Dan Brown"
+    ],
+    "correct": 1,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Jurassic Park romanının yazarı kimdir?",
+    "options": [
+      "Isaac Asimov",
+      "Stephen King",
+      "Michael Crichton",
+      "Arthur C. Clarke"
+    ],
+    "correct": 2,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Dune romanının yazarı kimdir?",
+    "options": [
+      "Isaac Asimov",
+      "Ray Bradbury",
+      "Philip K. Dick",
+      "Frank Herbert"
+    ],
+    "correct": 3,
+    "category": "Film ve dizi",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Blade Runner (1982) filminin yönetmeni kimdir?",
+    "options": [
+      "John Carpenter",
+      "Ridley Scott",
+      "James Cameron",
+      "David Cronenberg"
+    ],
+    "correct": 1,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "The Truman Show filminde başrol kimdir?",
+    "options": [
+      "Jim Carrey",
+      "Tom Hanks",
+      "Ben Stiller",
+      "Robin Williams"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Amélie filminin yönetmeni kimdir?",
+    "options": [
+      "Jean-Pierre Jeunet",
+      "Luc Besson",
+      "François Ozon",
+      "Michel Gondry"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Whiplash filminin yönetmeni kimdir?",
+    "options": [
+      "Damien Chazelle",
+      "Darren Aronofsky",
+      "Wes Anderson",
+      "David Fincher"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "The Social Network filminin yönetmeni kimdir?",
+    "options": [
+      "David Fincher",
+      "Danny Boyle",
+      "Aaron Sorkin",
+      "Christopher Nolan"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "12 Angry Men (1957) filminin yönetmeni kimdir?",
+    "options": [
+      "Alfred Hitchcock",
+      "Stanley Kubrick",
+      "Sidney Lumet",
+      "Billy Wilder"
+    ],
+    "correct": 2,
+    "category": "Film ve dizi",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "2001: A Space Odyssey filminin yönetmeni kimdir?",
+    "options": [
+      "George Lucas",
+      "Stanley Kubrick",
+      "Steven Spielberg",
+      "Ridley Scott"
+    ],
+    "correct": 1,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Cinema Paradiso filminin yönetmeni kimdir?",
+    "options": [
+      "Sergio Leone",
+      "Giuseppe Tornatore",
+      "Federico Fellini",
+      "Roberto Benigni"
+    ],
+    "correct": 1,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "The Lord of the Rings film üçlemesinin yönetmeni kimdir?",
+    "options": [
+      "George Lucas",
+      "Peter Jackson",
+      "Guillermo del Toro",
+      "Sam Raimi"
+    ],
+    "correct": 1,
+    "category": "Film ve dizi",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Hababam Sınıfı romanının yazarı kimdir?",
+    "options": [
+      "Rıfat Ilgaz",
+      "Aziz Nesin",
+      "Kemal Sunal",
+      "Orhan Kemal"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Babam ve Oğlum filminin yönetmeni kimdir?",
+    "options": [
+      "Çağan Irmak",
+      "Yavuz Turgul",
+      "Nuri Bilge Ceylan",
+      "Ferzan Özpetek"
+    ],
+    "correct": 0,
+    "category": "Film ve dizi",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Hangi hayvanın parmak izleri insanınkine oldukça benzer?",
+    "options": [
+      "Koala",
+      "Tembel hayvan",
+      "Kanguru",
+      "Panda"
+    ],
+    "correct": 0,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Botanik açıdan hangisi üzümsü meyve (berry) sayılır?",
+    "options": [
+      "Böğürtlen",
+      "Muz",
+      "Ahududu",
+      "Çilek"
+    ],
+    "correct": 1,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Küp biçimli dışkısıyla bilinen hayvan hangisidir?",
+    "options": [
+      "Vombat",
+      "Koala",
+      "Porsuk",
+      "Kunduz"
+    ],
+    "correct": 0,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "En büyük yaşayan balık türü hangisidir?",
+    "options": [
+      "Manta vatozu",
+      "Büyük beyaz köpekbalığı",
+      "Orkinos",
+      "Balina köpekbalığı"
+    ],
+    "correct": 3,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Hangi memeli gerçek anlamda aktif uçuş yapabilir?",
+    "options": [
+      "Kolugo",
+      "Şeker planörü",
+      "Yarasa",
+      "Uçan sincap"
+    ],
+    "correct": 2,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Yetişkin insanın tipik iskeletinde kaç kemik vardır?",
+    "options": [
+      "196",
+      "216",
+      "226",
+      "206"
+    ],
+    "correct": 3,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Ahtapot kanının mavi renginde hangi metal rol oynar?",
+    "options": [
+      "Demir",
+      "Bakır",
+      "Çinko",
+      "Magnezyum"
+    ],
+    "correct": 1,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Flamingoların pembe renginin temel kaynağı nedir?",
+    "options": [
+      "Tuz",
+      "Besinlerdeki karotenoidler",
+      "Güneş ışığı",
+      "Melanin"
+    ],
+    "correct": 1,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Köpekbalığı iskeleti ağırlıklı olarak neden oluşur?",
+    "options": [
+      "Kıkırdak",
+      "Keratin",
+      "Kemik",
+      "Silisyum"
+    ],
+    "correct": 0,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Arıların dansla ilettiği bilgilerden biri nedir?",
+    "options": [
+      "Kanat sayısı",
+      "Kraliçenin ağırlığı",
+      "Besin kaynağının yönü",
+      "Kovanın yaşı"
+    ],
+    "correct": 2,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Dünyanın en büyük yaşayan kuşu hangisidir?",
+    "options": [
+      "Albatros",
+      "Kondor",
+      "Emu",
+      "Devekuşu"
+    ],
+    "correct": 3,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Hangi hayvan yumurtlayan bir memelidir?",
+    "options": [
+      "Ornitorenk",
+      "Pangolin",
+      "Yunus",
+      "Koala"
+    ],
+    "correct": 0,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Kutup ayısının derisi genellikle ne renktir?",
+    "options": [
+      "Beyaz",
+      "Gri",
+      "Pembe",
+      "Siyah"
+    ],
+    "correct": 3,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Hangi gezegenin ortalama yoğunluğu sudan düşüktür?",
+    "options": [
+      "Neptün",
+      "Dünya",
+      "Jüpiter",
+      "Satürn"
+    ],
+    "correct": 3,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Hangi metal oda sıcaklığında sıvıdır?",
+    "options": [
+      "Cıva",
+      "Alüminyum",
+      "Bakır",
+      "Kalay"
+    ],
+    "correct": 0,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Hangi doğal madde Mohs ölçeğinde 10 sertliğindedir?",
+    "options": [
+      "Elmas",
+      "Kuvars",
+      "Topaz",
+      "Korindon"
+    ],
+    "correct": 0,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Bukalemunların dili avlanırken hangi özelliği gösterir?",
+    "options": [
+      "Elektrik üretir",
+      "Zehir enjekte eder",
+      "Hızla ileri fırlatılabilir",
+      "Işık yayar"
+    ],
+    "correct": 2,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "Hangi kuş geriye doğru kontrollü uçabilir?",
+    "options": [
+      "Martı",
+      "Sinek kuşu",
+      "Kartal",
+      "Leylek"
+    ],
+    "correct": 1,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "İpek böceği ipeği hangi amaçla üretir?",
+    "options": [
+      "Koza örmek",
+      "Yumurta döşemek",
+      "Su depolamak",
+      "Av yakalamak"
+    ],
+    "correct": 0,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "Hangi hayvanın erkek bireyi yavruları kuluçka kesesinde taşır?",
+    "options": [
+      "Denizatı",
+      "Yunus",
+      "Denizanası",
+      "Ahtapot"
+    ],
+    "correct": 0,
+    "category": "Şaşırtıcı bilgiler",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "12 kutunun her birinde 3 bilye var. Toplamdan 2 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "37",
+      "36",
+      "31",
+      "34"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "15 kutunun her birinde 4 bilye var. Toplamdan 3 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "57",
+      "53",
+      "61",
+      "60"
+    ],
+    "correct": 0,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "18 kutunun her birinde 5 bilye var. Toplamdan 4 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "90",
+      "86",
+      "91",
+      "81"
+    ],
+    "correct": 1,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "21 kutunun her birinde 6 bilye var. Toplamdan 5 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "127",
+      "115",
+      "121",
+      "126"
+    ],
+    "correct": 2,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "24 kutunun her birinde 7 bilye var. Toplamdan 2 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "168",
+      "166",
+      "159",
+      "173"
+    ],
+    "correct": 1,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "27 kutunun her birinde 8 bilye var. Toplamdan 3 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "205",
+      "221",
+      "213",
+      "216"
+    ],
+    "correct": 2,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "30 kutunun her birinde 9 bilye var. Toplamdan 4 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "266",
+      "257",
+      "270",
+      "275"
+    ],
+    "correct": 0,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "33 kutunun her birinde 10 bilye var. Toplamdan 5 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "330",
+      "315",
+      "325",
+      "335"
+    ],
+    "correct": 2,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "36 kutunun her birinde 11 bilye var. Toplamdan 2 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "383",
+      "394",
+      "396",
+      "405"
+    ],
+    "correct": 1,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "39 kutunun her birinde 12 bilye var. Toplamdan 3 bilye çıkarılırsa kaç bilye kalır?",
+    "options": [
+      "453",
+      "465",
+      "468",
+      "477"
+    ],
+    "correct": 1,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "3, 7, 11, 15, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "19",
+      "23",
+      "20",
+      "15"
+    ],
+    "correct": 0,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "4, 9, 14, 19, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "25",
+      "24",
+      "19",
+      "29"
+    ],
+    "correct": 1,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "5, 11, 17, 23, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "23",
+      "30",
+      "29",
+      "35"
+    ],
+    "correct": 2,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "6, 13, 20, 27, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "27",
+      "34",
+      "35",
+      "41"
+    ],
+    "correct": 1,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "7, 15, 23, 31, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "39",
+      "31",
+      "40",
+      "47"
+    ],
+    "correct": 0,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "8, 17, 26, 35, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "35",
+      "44",
+      "53",
+      "45"
+    ],
+    "correct": 1,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "9, 19, 29, 39, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "39",
+      "59",
+      "50",
+      "49"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "10, 21, 32, 43, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "65",
+      "55",
+      "43",
+      "54"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "11, 23, 35, 47, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "47",
+      "59",
+      "71",
+      "60"
+    ],
+    "correct": 1,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "12, 25, 38, 51, ? dizisinde aynı artış sürerse sıradaki sayı nedir?",
+    "options": [
+      "77",
+      "51",
+      "65",
+      "64"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Orta"
+  },
+  {
+    "question": "4 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "7",
+      "10",
+      "6",
+      "5"
+    ],
+    "correct": 2,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "5 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "10",
+      "11",
+      "15",
+      "9"
+    ],
+    "correct": 0,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "6 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "15",
+      "16",
+      "21",
+      "14"
+    ],
+    "correct": 0,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "7 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "20",
+      "22",
+      "28",
+      "21"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "8 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "27",
+      "29",
+      "36",
+      "28"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "9 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "45",
+      "37",
+      "35",
+      "36"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "10 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "55",
+      "44",
+      "46",
+      "45"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "11 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "66",
+      "56",
+      "54",
+      "55"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "12 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "65",
+      "67",
+      "66",
+      "78"
+    ],
+    "correct": 2,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  },
+  {
+    "question": "13 kişi birbirleriyle tam birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "options": [
+      "91",
+      "79",
+      "77",
+      "78"
+    ],
+    "correct": 3,
+    "category": "Mantık",
+    "difficulty": "Zor"
+  }
+]
