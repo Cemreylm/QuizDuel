@@ -13,7 +13,7 @@ def locate():
     return next(((c,r) for c,r in rooms.items() if request.sid in r['players']),(None,None))
 def player(name): return dict(name=name,score=0,right=0,wrong=0,missed=0,jokers={'half':True,'double':True},double=False,last_emoji=0)
 def scores(r): return [{k:p[k] for k in ('name','score','right','wrong','missed')} for p in r['players'].values()]
-def lobby(c,r): socketio.emit('lobby',dict(code=c,host=r['host'],players=scores(r)),to=c)
+def lobby(c,r): socketio.emit('lobby',dict(code=c,host=r['host'],players=scores(r),capacity=r['capacity']),to=c)
 @socketio.on('enter')
 def enter(d):
     with lock:
@@ -23,15 +23,15 @@ def enter(d):
         if not c:
             c=str(secrets.randbelow(900000)+100000)
             while c in rooms: c=str(secrets.randbelow(900000)+100000)
-            rooms[c]=dict(host=request.sid,players={},active=False,round='')
+            rooms[c]=dict(host=request.sid,players={},active=False,round='',capacity=3 if d.get('capacity')==3 else 2)
         r=rooms.get(c)
-        if not r or r['active'] or len(r['players'])>=2: return err('Oda bulunamadı veya dolu.')
+        if not r or r['active'] or len(r['players'])>=r['capacity']: return err('Oda bulunamadı veya dolu.')
         r['players'][request.sid]=player(name); join_room(c); lobby(c,r)
 @socketio.on('start')
 def start(d):
     with lock:
         c,r=locate()
-        if not r or r['host']!=request.sid or r['active'] or len(r['players'])!=2: return
+        if not r or r['host']!=request.sid or r['active'] or len(r['players'])!=r['capacity']: return
         try:
             qs=json.loads((BASE/'questions.json').read_text(encoding='utf-8-sig')); count=int(d.get('count',10))
             if count not in (10,20,30): count=10
@@ -75,7 +75,7 @@ def answer(d):
         p=r['players'][sid]; correct=a==r['correct']; pts=(100+int(100*remaining/20))*(2 if p['double'] else 1) if correct else 0
         p['score']+=pts; p['right' if correct else 'wrong']+=1; r['answers'][sid]=dict(answer=a,points=pts)
         socketio.emit('count',{'count':len(r['answers'])},to=c)
-        if len(r['answers'])==2: finish(c,r)
+        if len(r['answers'])==len(r['players']): finish(c,r)
 def finish(c,r):
     if r['closed']: return
     r['closed']=True
@@ -103,6 +103,7 @@ def rematch():
         if r and not r['active']: lobby(c,r)
 @socketio.on('disconnect')
 def disconnect():
+    party_leave(request.sid)
     with lock:
         c,r=locate()
         if not r: return
@@ -118,7 +119,7 @@ def hang_state(c,r):
 def hang_start():
     with lock:
         c,r=locate()
-        if not r or r['host']!=request.sid or r['active'] or len(r['players'])!=2:return
+        if not r or r['host']!=request.sid or r['active'] or len(r['players'])!=r['capacity']:return
         cat=random.choice(list(WORDS)); r.update(mode='hang',active=True,round=secrets.token_hex(8))
         for sid,p in list(r['players'].items()):r['players'][sid]=player(p['name'])
         r['hang']=dict(word=random.choice(WORDS[cat]),category=cat,used=set(),wrong=0,turn=random.choice(list(r['players'])),done=False)
@@ -139,18 +140,22 @@ def hang_guess(d):
             if solved:p['score']+=20
             ranked=sorted(r['players'].values(),key=lambda p:p['score'],reverse=True)
             h['winner']=ranked[0]['name'] if solved and ranked[0]['score']!=ranked[1]['score'] else None
-        else:h['turn']=next(x for x in r['players'] if x!=sid)
+        else:h['turn']=other(r,sid)
         hang_state(c,r)
 MODES=('memory','number','draw','connect','mine')
-def other(r,sid): return next(x for x in r['players'] if x!=sid)
+def other(r,sid):
+    ids=list(r['players']); return ids[(ids.index(sid)+1)%len(ids)]
+def leader(r):
+    ids=sorted(r['players'],key=lambda x:r['players'][x]['score'],reverse=True)
+    return ids[0] if r['players'][ids[0]]['score']>r['players'][ids[1]]['score'] else None
 def mini_state(c,r):
     g=r['mini']; mode=r['mode']
     for sid in r['players']:
         d=dict(mode=mode,turn=g['turn'],done=g.get('done',False),winner=g.get('winner'),players=scores(r),token=r['round'])
         if mode=='memory': d.update(board=[v if i in g['open'] or i in g['matched'] else '' for i,v in enumerate(g['board'])],matched=list(g['matched']),busy=len(g['open'])==2)
         if mode=='number': d.update(history=g['history'],secret=g['secret'] if d['done'] else None)
-        if mode=='connect': d['board']=g['board']
-        if mode=='mine': d.update(board=['💣' if d['done'] and i in g['mines'] else '✓' if i in g['opened'] else '' for i in range(25)])
+        if mode=='connect': d.update(board=g['board'],cols=g['cols'])
+        if mode=='mine': d.update(board=['💣' if i in g['hit'] or (d['done'] and i in g['mines']) else '✓' if i in g['opened'] else '' for i in range(25)],eliminated=[r['players'][x]['name'] for x in g['out']])
         if mode=='draw': d.update(word=g['word'] if sid==g['turn'] or d['done'] else None,history=g['history'],strokes=g['strokes'])
         socketio.emit('mini_state',d,to=sid)
 def mini_end(r,sid=None):
@@ -159,14 +164,15 @@ def mini_end(r,sid=None):
 def mini_start(d):
     with lock:
         c,r=locate(); mode=d.get('mode')
-        if not r or r['host']!=request.sid or r['active'] or len(r['players'])!=2 or mode not in MODES:return
+        if not r or r['host']!=request.sid or r['active'] or len(r['players'])!=r['capacity'] or mode not in MODES:return
         r.update(mode=mode,active=True,round=secrets.token_hex(8)); g=r['mini']=dict(turn=random.choice(list(r['players'])))
         for sid,p in list(r['players'].items()):r['players'][sid]=player(p['name'])
         if mode=='memory':
             g.update(board=list('🍎🍌🍇🍓🍒🍋🥝🍉🍍🥥🥑🍑')*2,open=[],matched=set());random.shuffle(g['board'])
         if mode=='number':g.update(secret=random.randint(1,100),history=[])
-        if mode=='connect':g['board']=[0]*42
-        if mode=='mine':g.update(mines=set(random.sample(range(25),5)),opened=set())
+        if mode=='connect':
+            g['cols'],g['rows']=(9,7) if r['capacity']==3 else (7,6);g['board']=[0]*(g['cols']*g['rows'])
+        if mode=='mine':g.update(mines=set(random.sample(range(25),5)),opened=set(),out=set(),hit=set())
         if mode=='draw':g.update(word=random.choice(['şemsiye','bisiklet','zürafa','uçak','balık','gitar','ev','ağaç','kedi','gemi','saat','kelebek','robot','tren','gözlük']),history=[],strokes=[])
         mini_state(c,r)
 def memory_close(c,token):
@@ -194,7 +200,7 @@ def mini_move(d):
                 if g['board'][a]==g['board'][b]:
                     g['matched'].update([a,b]);g['open']=[];p['score']+=1
                     if len(g['matched'])==24:
-                        o=other(r,sid);mini_end(r,sid if p['score']>r['players'][o]['score'] else o if p['score']<r['players'][o]['score'] else None)
+                        mini_end(r,leader(r))
                 else:socketio.start_background_task(memory_close,c,r['round'])
         elif mode=='number':
             if type(v)!=int or not 1<=v<=100 or any(x['value']==v for x in g['history']):return
@@ -202,20 +208,26 @@ def mini_move(d):
             if v==g['secret']:p['score']+=1;mini_end(r,sid)
             else:g['turn']=other(r,sid)
         elif mode=='mine':
-            if type(v)!=int or not 0<=v<25 or v in g['opened']:return
-            if v in g['mines']:mini_end(r,other(r,sid))
+            if type(v)!=int or not 0<=v<25 or v in g['opened'] or v in g['hit']:return
+            if v in g['mines']:
+                g['hit'].add(v);g['out'].add(sid)
+                alive=[x for x in r['players'] if x not in g['out']]
+                if len(alive)==1:mini_end(r,alive[0])
             else:
                 g['opened'].add(v);p['score']+=1
-                if len(g['opened'])==20:mini_end(r)
-                else:g['turn']=other(r,sid)
+            if r['active']:
+                nxt=other(r,sid)
+                while nxt in g['out']:nxt=other(r,nxt)
+                g['turn']=nxt
         elif mode=='connect':
-            if type(v)!=int or not 0<=v<7:return
-            b=g['board'];idx=next((i*7+v for i in range(5,-1,-1) if not b[i*7+v]),None)
+            cols,rows=g['cols'],g['rows']
+            if type(v)!=int or not 0<=v<cols:return
+            b=g['board'];idx=next((i*cols+v for i in range(rows-1,-1,-1) if not b[i*cols+v]),None)
             if idx is None:return
-            color=list(r['players']).index(sid)+1;b[idx]=color;y,x=divmod(idx,7)
+            color=list(r['players']).index(sid)+1;b[idx]=color;y,x=divmod(idx,cols)
             def count(dy,dx):
                 n=0;yy=y+dy;xx=x+dx
-                while 0<=yy<6 and 0<=xx<7 and b[yy*7+xx]==color:n+=1;yy+=dy;xx+=dx
+                while 0<=yy<rows and 0<=xx<cols and b[yy*cols+xx]==color:n+=1;yy+=dy;xx+=dx
                 return n
             if any(1+count(a,b_)+count(-a,-b_)>=4 for a,b_ in [(1,0),(0,1),(1,1),(1,-1)]):p['score']+=1;mini_end(r,sid)
             elif all(b):mini_end(r)
@@ -231,5 +243,8 @@ def stroke(d):
         elif isinstance(v,list) and len(v)==4 and all(type(x) in (int,float) and 0<=x<=1 for x in v) and len(g['strokes'])<5000:g['strokes'].append(v)
         else:return
         socketio.emit('stroke',dict(line=v,token=r['round']),to=c)
+
+from party import install
+party_leave=install(app,socketio)
 
 if __name__=='__main__': socketio.run(app,host='0.0.0.0',port=5000,allow_unsafe_werkzeug=True)
